@@ -37,3 +37,9 @@ No private, patient, or personally identifiable data is included in this reposit
 ## Power BI visualization
 
 Dashboard design, KPI cards, charts, DAX measure examples, and a screenshot placeholder (de-identified/sample data only): [powerbi/README.md](powerbi/README.md)
+
+## Dashboard Preview (Sample Data)
+
+![Clinical enrollment and outcomes dashboard - sample data](powerbi/screenshots/clinical-dashboard.svg)
+
+*Power BI-style dashboard built from the sample data in `data/clinical_participants_visits.csv` (20 sample records): 85% complete records, Arm A 11 / Arm B 9, and 40% improved outcomes. Illustrative sample data only - no patient data.*
