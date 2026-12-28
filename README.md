@@ -1,2 +1,27 @@
-# Clinical-Data-Analysis-IU-REDCap-154
-Clinical Data Analysis (IU REDCap, 154+ records) — Excel, SQL, Power BI and Python. No private or patient data.
+# Clinical Data Analysis — IU REDCap (154+ Records)
+
+By Arun Kumar Soora
+
+## Overview
+Clinical data analysis project based on Indiana University (IU) REDCap research data covering 154+ records. The project focuses on cleaning, validating, and analyzing clinical research data and presenting findings in clear, reproducible reports and dashboards.
+
+## Tools
+- Excel — data cleaning, validation checks, and summary tables
+- SQL — querying, joining, and aggregating clinical datasets
+- Power BI — interactive dashboards and visual reporting
+- Python — data preparation and analysis (pandas)
+- REDCap — clinical research data capture and export
+
+## What the project does
+- Exports and structures REDCap data (154+ records) for analysis
+- Checks completeness, consistency, and data quality across study variables
+- Summarizes participant/cohort characteristics and key clinical measures
+- Builds visual summaries for research reporting and review
+
+## Results
+- A clean, analysis-ready dataset derived from REDCap exports
+- Reproducible summaries and dashboards supporting clinical research reporting
+- Documented data-quality checks to improve reliability of findings
+
+## Data & privacy
+No private, patient, or personally identifiable data is included in this repository. Only project descriptions and methods are shared, in line with research data privacy requirements.
