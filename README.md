@@ -25,3 +25,15 @@ Clinical data analysis project based on Indiana University (IU) REDCap research 
 
 ## Data & privacy
 No private, patient, or personally identifiable data is included in this repository. Only project descriptions and methods are shared, in line with research data privacy requirements.
+
+## Quantified results (resume)
+- **154+ clinical records** cleaned, validated, and analyzed from IU REDCap research data.
+- Data-quality checks covered completeness, missing values, duplicates, and plausible-range validation across study variables before reporting.
+
+## Sample data & SQL (try it yourself)
+- [`data/sample_synthetic_data.csv`](data/sample_synthetic_data.csv) — **SAMPLE / SYNTHETIC data only** (every row labeled `SAMPLE_SYNTHETIC`, age bands instead of ages). No PHI, private, or real participant data is included.
+- [`sql/queries.sql`](sql/queries.sql) — completeness, missing-value audit, duplicate, range-validation, outcome-by-arm, and age-group summary queries.
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/arun-kumar-soora
+- GitHub: https://github.com/ArunSoora
