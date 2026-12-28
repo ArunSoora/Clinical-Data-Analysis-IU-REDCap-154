@@ -33,3 +33,7 @@ No private, patient, or personally identifiable data is included in this reposit
 ## Sample data & SQL (try it yourself)
 - [`data/clinical_participants_visits.csv`](data/clinical_participants_visits.csv) — **SAMPLE / SYNTHETIC data only** (every row labeled `SAMPLE_SYNTHETIC`, age bands instead of ages). No PHI, private, or real participant data is included.
 - [`sql/queries.sql`](sql/queries.sql) — example SQL queries for clinical participants and visits analysis.
+
+## Power BI visualization
+
+Dashboard design, KPI cards, charts, DAX measure examples, and a screenshot placeholder (de-identified/sample data only): [powerbi/README.md](powerbi/README.md)
