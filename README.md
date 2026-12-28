@@ -31,9 +31,4 @@ No private, patient, or personally identifiable data is included in this reposit
 - Data-quality checks covered completeness, missing values, duplicates, and plausible-range validation across study variables before reporting.
 
 ## Sample data & SQL (try it yourself)
-- [`data/sample_synthetic_data.csv`](data/sample_synthetic_data.csv) — **SAMPLE / SYNTHETIC data only** (every row labeled `SAMPLE_SYNTHETIC`, age bands instead of ages). No PHI, private, or real participant data is included.
-- [`sql/queries.sql`](sql/queries.sql) — completeness, missing-value audit, duplicate, range-validation, outcome-by-arm, and age-group summary queries.
-
-## Connect
-- LinkedIn: https://www.linkedin.com/in/arun-kumar-soora
-- GitHub: https://github.com/ArunSoora
+- [`data/clinical_participants_visits.csv`](data/clinical_participants_visits.csv) — **SAMPLE / SYNTHETIC data only** (every row labeled `SAMPLE_SYNTHETIC`, age bands instead of ages). No PHI, private, or real participant data is included.
